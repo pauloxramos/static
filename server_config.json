@@ -1,0 +1,15 @@
+{
+  "branding": {
+    "title": "Gogu Player",
+    "subtitle": "Um player pensado para uma navegação rápida e eficiente.",
+    "supportMessage": "Em caso de erro de carregamento ou acesso, consulte o suporte do seu provedor."
+  },
+  "tmdbApiKey": "",
+  "servers": [
+    {
+      "name": "Servidor Principal",
+      "url": "http://seu-servidor-aqui.com",
+      "enabled": true
+    }
+  ]
+}
