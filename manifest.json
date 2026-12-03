@@ -7,8 +7,18 @@
   "tmdbApiKey": "",
   "servers": [
     {
-      "name": "Servidor Principal",
-      "url": "http://seu-servidor-aqui.com",
+      "name": "FA",
+      "url": "http://pfast27.com",
+      "enabled": true
+    },
+    {
+      "name": "FA2",
+      "url": "http://wrevplay.win",
+      "enabled": true
+    },
+    {
+      "name": "TESTE PARA DAR ERRO",
+      "url": "http://servidor-3.com",
       "enabled": true
     }
   ]
