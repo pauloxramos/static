@@ -7,7 +7,7 @@
   "tmdbApiKey": "",
   "servers": [
     {
-      "name": "FA",
+      "name": "FAaa",
       "url": "http://pfast27.com",
       "enabled": true
     },
